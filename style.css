@@ -1,0 +1,179 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #0b0e13;
+  color: #ffffff;
+  font-family: Arial, sans-serif;
+  padding: 22px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 48px;
+}
+
+.logo {
+  font-size: 27px;
+  font-weight: bold;
+}
+
+.logo span,
+.welcome h1 span {
+  color: #39dc9b;
+}
+
+.version {
+  color: #39dc9b;
+  border: 1px solid #39dc9b;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+.welcome {
+  margin-bottom: 32px;
+}
+
+.small-text {
+  color: #39dc9b;
+  font-size: 11px;
+  letter-spacing: 2px;
+  margin-bottom: 15px;
+}
+
+.welcome h1 {
+  font-size: 42px;
+  line-height: 1.15;
+  margin-bottom: 15px;
+}
+
+.description,
+.payment-card p {
+  color: #a5aab3;
+  line-height: 1.6;
+}
+
+.payment-card {
+  background: #171c24;
+  border: 1px solid #292f39;
+  padding: 22px;
+  border-radius: 20px;
+}
+
+.payment-card h2,
+.results h2 {
+  font-size: 20px;
+  margin-bottom: 8px;
+}
+
+.payment-card p {
+  font-size: 13px;
+  margin-bottom: 22px;
+}
+
+button {
+  width: 100%;
+  padding: 16px;
+  border: none;
+  border-radius: 12px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.scan-button {
+  background: #252d37;
+  color: white;
+  border: 1px solid #39dc9b;
+}
+
+.scan-button span {
+  font-size: 20px;
+  margin-right: 8px;
+}
+
+.separator {
+  text-align: center;
+  color: #777f8b;
+  font-size: 10px;
+  margin: 24px 0;
+}
+
+label {
+  display: block;
+  color: #d8dce2;
+  font-size: 13px;
+  margin: 17px 0 9px;
+}
+
+input {
+  width: 100%;
+  padding: 15px;
+  background: #0e1218;
+  border: 1px solid #343b47;
+  border-radius: 10px;
+  color: white;
+  font-size: 15px;
+  outline: none;
+}
+
+input:focus {
+  border-color: #39dc9b;
+}
+
+.compare-button {
+  background: #39dc9b;
+  color: #07130e;
+  margin-top: 24px;
+}
+
+.results {
+  margin-top: 25px;
+  padding: 20px;
+  background: #171c24;
+  border-radius: 16px;
+}
+
+footer {
+  text-align: center;
+  color: #777f8b;
+  font-size: 11px;
+  margin-top: 35px;
+}
+
+.offer-item {
+  background: #202833;
+  border: 1px solid #394451;
+  padding: 16px;
+  margin-top: 14px;
+  border-radius: 13px;
+}
+
+.offer-item h3 {
+  color: #39dc9b;
+  margin-bottom: 8px;
+}
+
+.offer-item p {
+  color: #d0d5dc;
+  margin-bottom: 12px;
+}
+
+.offer-item button {
+  background: #39dc9b;
+  color: #07130e;
+  padding: 12px;
+}
+
+.demo-note {
+  color: #a5aab3;
+  font-size: 11px;
+  margin-top: 16px;
+}

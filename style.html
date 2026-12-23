@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MAX It - Cashback Optimizer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="logo">MAX<span> It.</span></div>
+    <div class="version">V0.3</div>
+  </header>
+
+  <main>
+    <section class="welcome">
+      <p class="small-text">SMART PAYMENTS. BETTER REWARDS.</p>
+      <h1>Pay Smart.<br><span>Save More.</span></h1>
+      <p class="description">
+        Find the best available UPI offer before you pay.
+      </p>
+    </section>
+
+    <section class="payment-card">
+      <h2>Start a payment</h2>
+      <p>Scan a merchant QR code or enter UPI details.</p>
+
+      <button class="scan-button" onclick="scanQR()">
+        <span>▦</span> Scan QR Code
+      </button>
+      <div id="qr-reader" style="width:100%; margin-top:15px;" hidden></div>
+<p id="scanStatus" style="color:#39dc9b; margin-top:10px;"></p>
+
+      <div class="separator">OR ENTER DETAILS</div>
+
+      <label>Merchant UPI ID</label>
+      <input id="upiId" type="text"
+        placeholder="merchant@upi">
+
+      <label>Payment amount (₹)</label>
+      <input id="amount" type="number"
+        placeholder="Enter amount">
+
+      <button class="compare-button" onclick="compareOffers()">
+        Find Best Cashback →
+      </button>
+    </section>
+
+    <section id="results" class="results" hidden>
+      <h2>Best available offer</h2>
+      <div id="offerResult"></div>
+    </section>
+    <button class="scan-button"
+  onclick="openAnyUPIApp()">
+  Open another UPI app
+</button>
+
+    <footer>
+      MAX It © 2026 · Smart UPI Companion
+    </footer>
+  </main>
+
+ <script src="https://unpkg.com/html5-qrcode"></script>
+<script src="script.js"></script>
+</body>
+</html>
